@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 3384385777304929607}
   m_Layer: 0
   m_Name: Enemy
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -132,3 +132,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d4a4adefefdc28741a64ec98ce2aef28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  player: {fileID: 1213257441157248164}
+  speed: -0.05
+  rb: {fileID: 0}
+  bc: {fileID: 0}
+  isPool: 0
+  waypoints: []

@@ -9,7 +9,7 @@ public class Enemy : MonoBehaviour
 
 
     public GameObject player;
-    public float speed = -0.05f;
+    public float speed = -0.005f;
     public Rigidbody2D rb;
     public BoxCollider2D bc;
     private Vector2 comparePos;
@@ -18,8 +18,8 @@ public class Enemy : MonoBehaviour
 
     private float patrolSpeed = 2f;
     private float chaseSpeed = 4f;
-    private float detectionRange = 0f;
-    private float loseSightRange = 0f;
+    private float detectionRange = 5f;
+    private float loseSightRange = 2f;
 
     [SerializeField] private Transform[] waypoints;
     private int currentWaypointIndex = 0;
@@ -43,7 +43,7 @@ public class Enemy : MonoBehaviour
     protected virtual void Update()
     {
         comparePos = gameObject.transform.position - player.transform.position;
-        if (comparePos.x <= 25 && comparePos.y <= 25 && comparePos.x > 0 && comparePos.y > 0 || comparePos.x >= -25 && comparePos.y >= -25 && comparePos.x < 0 && comparePos.y < 0) checkedPOS = true;
+        if (comparePos.x <= 5 && comparePos.y <= 5 && comparePos.x > 0 && comparePos.y > 0 || comparePos.x >= -5 && comparePos.y >= -5 && comparePos.x < 0 && comparePos.y < 0) checkedPOS = true;
         {
             gameObject.transform.position += new Vector3(speed, 0, 0);
             if (rb.linearVelocity.magnitude > speed)

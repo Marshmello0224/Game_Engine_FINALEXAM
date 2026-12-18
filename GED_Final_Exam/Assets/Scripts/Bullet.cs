@@ -8,6 +8,6 @@ public class Bullet : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         Transform playerTransform = GameObject.FindWithTag("Player").transform;
-        rb.linearVelocity = transform.right * playerTransform.localScale.x * bulletSpeed;
+        rb.linearVelocity = transform.up * playerTransform.localScale.y * bulletSpeed;
     }
 }
